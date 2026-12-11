@@ -1,3 +1,5 @@
+DOCKER_PLATFORM:
+- linux/amd64
 c_compiler:
 - gcc
 c_compiler_version:
@@ -16,3 +18,5 @@ ncurses:
 - '6'
 target_platform:
 - linux-riscv64
+zlib:
+- '1'
